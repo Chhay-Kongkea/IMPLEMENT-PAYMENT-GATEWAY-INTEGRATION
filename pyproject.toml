@@ -1,0 +1,17 @@
+[project]
+name = "payment-gateway-integration"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "asyncpg>=0.32.0",
+    "fastapi>=0.170.6",
+    "httpx>=0.29.0",
+    "pydantic-settings>=2.16.4",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "qrcode[pil]>=8.3.1",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "stripe>=17.2.0",
+    "uvicorn[standard]>=0.58.0",
+]
